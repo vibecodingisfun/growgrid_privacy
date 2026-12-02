@@ -28,7 +28,7 @@
     <li>人脸比对全部在你的手机上完成，照片不会上传。</li>
     <li>GrowGrid 没有自己的服务器，也没有注册账号。</li>
     <li>GrowGrid 不含广告、统计分析或追踪 SDK，不出售任何数据。</li>
-    <li>订阅由 Apple 收款，订阅状态通过 RevenueCat 判断。</li>
+    <li>订阅和买断由 Apple 收款，App 在手机上向 Apple 查询购买状态。</li>
   </ul>
 
   <h2>2. 相册和照片</h2>
@@ -44,8 +44,9 @@
   <p>这些信息只保存在 App 的本地数据库里。删除 GrowGrid 会一并删除它们。在 App 里修改生日会清空已找到的照片。</p>
 
   <h2>4. 订阅和购买</h2>
-  <p>GrowGrid Pro 是 Apple 的自动续期订阅。付款、续期和取消由 Apple 处理，GrowGrid 看不到你的付款信息。</p>
-  <p>为了判断订阅是否有效，App 使用 RevenueCat 服务。RevenueCat 会收到 App Store 的购买记录和一个随机生成的匿名用户标识，不会收到照片、孩子的名字或生日。RevenueCat 的隐私政策见 <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>。</p>
+  <p>GrowGrid Pro 可以通过 Apple 的自动续期订阅（按月或按年）或一次买断获得。付款、续期和取消由 Apple 处理，GrowGrid 看不到你的付款信息。</p>
+  <p>为了判断要不要去掉水印，App 在手机上通过 Apple 的 StoreKit 读取你的购买记录。GrowGrid 没有服务器，不会把购买记录发给任何第三方。</p>
+  <p>首页的公告来自 vibecodingisfun.github.io 上的一个公开文件。App 只下载这个文件和其中的图片，不发送照片、孩子的名字、生日或任何账号信息。和打开任何网页一样，GitHub 会看到这次请求的 IP 地址。</p>
 
   <h2>5. 儿童</h2>
   <p>GrowGrid 是给家长使用的工具。App 处理的孩子照片和信息只在家长的手机上，GrowGrid 不收集、不上传、不分享任何儿童的个人信息。</p>
