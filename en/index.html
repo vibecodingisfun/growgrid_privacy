@@ -20,36 +20,39 @@
 </head>
 <body>
   <h1>GrowGrid Privacy Policy</h1>
-  <p class="meta">Last updated: December 5, 2026 · iPhone</p>
-  <p>GrowGrid helps you find your child's photo for each age in your library and turn them into a grid with age labels. This policy explains what information GrowGrid uses, where it is kept, and who can see it.</p>
+  <p class="meta">Last updated: December 5, 2026 · iPhone and Android</p>
+  <p>GrowGrid helps you find your child's photo for each age in your library and turn them into a grid with age labels. It also makes passport photos and helps you tidy your library. This policy explains what information GrowGrid uses, where it is kept, and who can see it. It covers the iPhone app and the Android app; where the two differ, each is described.</p>
   <h2>1. In short</h2>
   <ul>
-    <li>Face matching happens entirely on your iPhone. Your photos are never uploaded.</li>
+    <li>Face matching happens entirely on your phone. Your photos are never uploaded.</li>
     <li>GrowGrid has no server of its own and no accounts.</li>
     <li>GrowGrid has no ads, analytics, or tracking SDKs, and does not sell any data.</li>
-    <li>Apple handles payment for subscriptions and the lifetime purchase. The app checks your purchase status with Apple on your iPhone.</li>
+    <li>Apple (iPhone) or Google Play (Android) handles payment for subscriptions and the lifetime purchase. The app checks your purchase status with them on your phone.</li>
   </ul>
-  <h2>2. Your photo library</h2>
-  <p>After you allow access to your full library, GrowGrid reads each photo's capture date and image on your iPhone and uses Apple's Vision framework to compare faces with the face you picked. Photos, face features, and match results never leave the device.</p>
-  <p>Instead of, or as well as, the whole library, you can pick photos yourself in Settings › Photo sources. GrowGrid then keeps reduced copies of only the photos you picked, in its own storage on your iPhone, until you remove them there. They are never uploaded either.</p>
-  <p>When you save a grid, GrowGrid writes the square photos to a "GrowGrid" album on your iPhone. You decide whether to post them anywhere.</p>
-  <h2>3. Information kept on your iPhone</h2>
+  <h2>2. Your photo library and camera</h2>
+  <p>After you allow access to your library, GrowGrid reads each photo's capture date and image on your phone and compares faces with the face you picked. On iPhone it uses Apple's Vision framework. On Android it uses open-source face models (YuNet and SFace, from OpenCV) that are installed with the app and run on the phone. Photos, face features, and match results never leave the device.</p>
+  <p>Instead of, or as well as, the whole library, you can pick photos yourself in Settings › Photo sources. GrowGrid then keeps reduced copies of only the photos you picked, in its own storage on your phone, until you remove them there. They are never uploaded either.</p>
+  <p>When you save a grid, a video, or a passport photo, GrowGrid writes the file to your photo library (a "GrowGrid" album; on Android, the Pictures/GrowGrid folder). You decide whether to post it anywhere.</p>
+  <p><strong>Passport photos.</strong> You can take a photo with the camera or choose one from your library. GrowGrid uses the camera only while you take the photo. The photo is checked for size and position and cropped on your phone, and is not uploaded.</p>
+  <p><strong>Tidying your library.</strong> GrowGrid deletes the photos you chose only after you confirm. Deleted photos go to Recently Deleted (the system trash on Android 11 and later), where you can get them back for as long as the system keeps them. Android 10 and earlier has no trash, so photos deleted there cannot be brought back.</p>
+  <h2>3. Information kept on your phone</h2>
   <ul>
     <li>Your child's name (a nickname is fine) and birthday, used to work out your child's age in each photo.</li>
     <li>The identifier of the reference photo you picked; for each candidate photo, its identifier, capture date, match score, and your keep or drop choice.</li>
-    <li>The template and grid size you chose.</li>
+    <li>The template and grid size you chose, and which photos you chose to keep while tidying.</li>
   </ul>
   <p>This information is stored only in the app's local database. Deleting GrowGrid deletes it. Changing the birthday in the app clears the photos found so far.</p>
-  <h2>4. Subscriptions and purchases</h2>
-  <p>GrowGrid Pro is available as an Apple auto-renewable subscription (monthly or yearly) or as a one-time lifetime purchase. Apple handles payment, renewal, and cancellation; GrowGrid never sees your payment details.</p>
-  <p>To decide whether to remove the mark, the app reads your purchase record from Apple's StoreKit on your iPhone. GrowGrid has no server and does not send purchase records to any third party.</p>
+  <h2>4. Subscriptions, purchases, and the network</h2>
+  <p>GrowGrid Pro is available as an auto-renewing subscription (monthly or yearly) or as a one-time lifetime purchase. Apple handles payment, renewal, and cancellation on iPhone; Google Play handles them on Android. GrowGrid never sees your payment details.</p>
+  <p>To decide whether to remove the mark, the app reads your purchase record on your phone: from Apple's StoreKit on iPhone, and from Google Play Billing on Android. GrowGrid has no server and does not send purchase records to any third party.</p>
   <p>The notice on Home comes from a public file on vibecodingisfun.github.io. The app only downloads that file and its picture. It sends no photos, no child's name or birthday, and no account details. As with opening any web page, GitHub sees the IP address of the request.</p>
+  <p>Now and then the app asks whether you would like to rate it. The rating window is shown by the App Store or Google Play; GrowGrid does not learn whether you rated or what you wrote. Send feedback, in Settings, opens your own mail app with the app version, system version, and phone model filled in; you decide whether to send it and what it says.</p>
   <h2>5. Children</h2>
-  <p>GrowGrid is a tool for parents. The photos and details of children it handles stay on the parent's iPhone. GrowGrid does not collect, upload, or share any child's personal information.</p>
+  <p>GrowGrid is a tool for parents and is not directed at children. The photos and details of children it handles stay on the parent's phone. GrowGrid does not collect, upload, or share any child's personal information.</p>
   <h2>6. Your choices</h2>
   <ul>
-    <li>Turn off GrowGrid's photo access any time in Settings › Privacy &amp; Security › Photos.</li>
-    <li>Manage or cancel a subscription in Settings › Apple ID › Subscriptions.</li>
+    <li>iPhone: turn off GrowGrid's photo access any time in Settings › Privacy &amp; Security › Photos, and manage or cancel a subscription in Settings › Apple ID › Subscriptions.</li>
+    <li>Android: turn off photo or camera access any time in Settings › Apps › GrowGrid › Permissions, and manage or cancel a subscription in Google Play under Payments &amp; subscriptions › Subscriptions.</li>
     <li>Delete the app to delete all local data. GrowGrid holds no server-side data to delete.</li>
   </ul>
   <h2>7. Changes</h2>
