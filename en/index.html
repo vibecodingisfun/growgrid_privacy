@@ -20,12 +20,12 @@
 </head>
 <body>
   <h1>GrowGrid Privacy Policy</h1>
-  <p class="meta">Last updated: December 12, 2026 · iPhone and Android</p>
+  <p class="meta">Last updated: December 21, 2026 · iPhone and Android</p>
   <p>GrowGrid helps you find your child's photo for each age in your library and turn them into a grid with age labels. It also makes passport photos and helps you tidy your library. This policy explains what information GrowGrid uses, where it is kept, and who can see it. It covers the iPhone app and the Android app; where the two differ, each is described.</p>
   <h2>1. In short</h2>
   <ul>
     <li>Face matching happens entirely on your phone. Your photos are never uploaded.</li>
-    <li>GrowGrid has no accounts. The only thing it ever sends to our server is a feedback message you choose to send.</li>
+    <li>GrowGrid has no accounts. It sends something to our server only when you choose to: a feedback message, or, if you use Invite friends on iPhone, a random invite code and a coded form of Apple&rsquo;s download record (see section 4).</li>
     <li>GrowGrid has no ads, analytics, or tracking SDKs, and does not sell any data.</li>
     <li>Apple (iPhone) or Google Play (Android) handles payment for subscriptions and the lifetime purchase. The app checks your purchase status with them on your phone.</li>
   </ul>
@@ -33,19 +33,22 @@
   <p>After you allow access to your library, GrowGrid reads each photo's capture date and image on your phone and compares faces with the face you picked. On iPhone it uses Apple's Vision framework. On Android it uses open-source face models (YuNet and SFace, from OpenCV) that are installed with the app and run on the phone. Photos, face features, and match results never leave the device.</p>
   <p>Instead of, or as well as, the whole library, you can pick photos yourself in Settings › Photo sources. GrowGrid then keeps reduced copies of only the photos you picked, in its own storage on your phone, until you remove them there. They are never uploaded either.</p>
   <p>When you save a grid, a video, or a passport photo, GrowGrid writes the file to your photo library (a "GrowGrid" album; on Android, the Pictures/GrowGrid folder). You decide whether to post it anywhere.</p>
+  <p><strong>Photo analysis.</strong> For "On this day", GrowGrid looks at photos taken around the same date in earlier years: how sharp and well exposed they are, and where the faces are. When you pick a child, it also compares faces with that child. This all happens on your phone. The results (including where each person's face is in a photo) are kept in a separate file that is left out of iCloud and Google backups, and you can clear them any time in Settings › Photo analysis.</p>
   <p><strong>Passport photos.</strong> You can take a photo with the camera or choose one from your library. GrowGrid uses the camera only while you take the photo. The photo is checked for size and position and cropped on your phone, and is not uploaded.</p>
   <p><strong>Tidying your library.</strong> GrowGrid deletes the photos you chose only after you confirm. Deleted photos go to Recently Deleted (the system trash on Android 11 and later), where you can get them back for as long as the system keeps them. Android 10 and earlier has no trash, so photos deleted there cannot be brought back.</p>
   <h2>3. Information kept on your phone</h2>
   <ul>
     <li>Your child's name (a nickname is fine) and birthday, used to work out your child's age in each photo.</li>
     <li>The identifier of the reference photo you picked; for each candidate photo, its identifier, capture date, match score, and your keep or drop choice.</li>
+    <li>Photo analysis results (see above), in a separate file left out of phone backups.</li>
     <li>The template and grid size you chose, and which photos you chose to keep while tidying.</li>
   </ul>
   <p>This information is stored only in the app's local database. Deleting GrowGrid deletes it. Changing the birthday in the app clears the photos found so far.</p>
   <h2>4. Subscriptions, purchases, and the network</h2>
   <p>GrowGrid Pro is available as an auto-renewing subscription (monthly or yearly) or as a one-time lifetime purchase. Apple handles payment, renewal, and cancellation on iPhone; Google Play handles them on Android. GrowGrid never sees your payment details.</p>
-  <p>To decide whether to remove the mark, the app reads your purchase record on your phone: from Apple's StoreKit on iPhone, and from Google Play Billing on Android. GrowGrid does not send purchase records to its server or to any third party.</p>
+  <p>To decide whether to remove the mark, the app reads your purchase record on your phone: from Apple's StoreKit on iPhone, and from Google Play Billing on Android. GrowGrid does not send purchase records to its server or to any third party. (Invite friends uses Apple&rsquo;s download record, not your purchases; see below.)</p>
   <p>The notice on Home comes from a public file on vibecodingisfun.github.io. The app only downloads that file and its picture. It sends no photos, no child's name or birthday, and no account details. As with opening any web page, GitHub sees the IP address of the request.</p>
+  <p><strong>Invite friends (iPhone).</strong> Nothing about invites is sent unless you use them. When you tap Invite friends, the app makes a random secret on your phone and keeps it, with your invite code, in your iCloud Keychain (in your own Apple account, so a reward still works on a new phone). It sends our referral service at tennisintelligence.org (run on Cloudflare) the secret and Apple&rsquo;s signed record that your Apple Account downloaded GrowGrid (the &ldquo;App Transaction&rdquo;: an identifier for this app and account, and the date of the first download). When a friend opens your link or types your code, their app sends the code and a random id made on their phone; when they save their first work, it sends their own App Transaction. The service checks Apple&rsquo;s signature and keeps only: keyed hashes of the secret and of the download identifiers, your invite code, the date it was made, how many friends counted, and whether a reward code was given. Apple&rsquo;s record also contains fields the service neither uses nor stores (such as the app version and a one-time value Apple uses to tie the record to a device). It never receives photos, names, birthdays, contacts or email addresses, and it keeps no IP addresses (to limit abuse it keeps a hashed form of the network address, with a key that changes daily, for about two hours). The stored hashes cannot be turned back into your Apple Account. Invites that never complete are deleted after 30 days. <em>Delete my invite data</em>, in Settings &rsaquo; Invite friends, deletes your invite code and what is linked to it; hashes of friends already counted and of rewards already given are kept without that link, so the same download or reward can never count twice. If you joined through a friend&rsquo;s invite, what the service keeps about you is only the keyed hash of your download identifier, linked to your friend&rsquo;s code until they delete their invite data; email us to have it removed. Rewards are Apple offer codes, redeemed in the App Store. Invites are not counted on Android; there the app only shares a link.</p>
   <p>Now and then the app asks whether you would like to rate it. The rating window is shown by the App Store or Google Play; GrowGrid does not learn whether you rated or what you wrote. Send feedback, in Settings, sends the message you write, a reply email if you add one, and one line with the app version, system version, and phone model to our feedback server at tennisintelligence.org (run on Cloudflare), which emails it to us. Nothing is sent until you press Send. The message is emailed to our inbox (Gmail, run by Google). On the server, the reply email is erased after 30 days and the message after 12 months; we delete inbox copies when no longer needed, and everything at once if you ask. To limit abuse, the server keeps a hashed form of the network address, with a key that changes daily, for about two hours. If the server can't be reached, the app offers to open your mail app instead.</p>
   <h2>5. Children</h2>
   <p>GrowGrid is a tool for parents and is not directed at children. The photos and details of children it handles stay on the parent's phone. GrowGrid does not collect, upload, or share any child's personal information. Please don't include a child's personal details in feedback.</p>
@@ -53,7 +56,7 @@
   <ul>
     <li>iPhone: turn off GrowGrid's photo access any time in Settings › Privacy &amp; Security › Photos, and manage or cancel a subscription in Settings › Apple ID › Subscriptions.</li>
     <li>Android: turn off photo or camera access any time in Settings › Apps › GrowGrid › Permissions, and manage or cancel a subscription in Google Play under Payments &amp; subscriptions › Subscriptions.</li>
-    <li>Delete the app to delete all local data. The only server-side data is feedback you sent; email us to have it deleted.</li>
+    <li>Delete the app to delete all local data. Server-side data is only feedback you sent and, if you used Invite friends, the invite data above. Delete invite data in Settings &rsaquo; Invite friends; email us to have feedback deleted.</li>
   </ul>
   <h2>7. Changes</h2>
   <p>If this policy changes materially, we will update the date at the top of this page.</p>
